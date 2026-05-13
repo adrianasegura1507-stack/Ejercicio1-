@@ -9,5 +9,15 @@ for i in range(1, 6):
         suma = suma + nota
     else:
         print("ERROR: Nota no válida.")
-        suma = -1
+        suma = -1 #Aquí lo que hago es darle un nuevo valor a suma para que, en el caso de ser falso, no siga el resto del programa con el siguiente if
         break
+# 4. Se promedian las notas del estudiante
+    if suma != -1:
+        prom = suma / 5
+        # 5. Resultado final
+        if prom >= 4.5:
+            print("¡Tu promedio fue", prom, ", excelente! Ha aprobado.")
+        elif prom >= 3.0:
+            print("Tu promedio fue", prom, ". Ha aprobado.")
+        else:
+            print("Tu promedio fue", prom, ". Ha reprobado.")
